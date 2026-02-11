@@ -1,0 +1,1224 @@
+{
+    "FileVersion": "2025.9.30",
+    "EnableAddressable": true,
+    "SupportExtensionless": true,
+    "LocationToLower": false,
+    "IncludeAssetGUID": true,
+    "ReplaceAssetPathWithAddress": false,
+    "OutputNameStyle": 0,
+    "BuildBundleType": 1,
+    "BuildPipeline": "EditorSimulateBuildPipeline",
+    "PackageName": "DefaultPackage",
+    "PackageVersion": "Simulate",
+    "PackageNote": "2026/2/11 14:36:22",
+    "AssetList": [
+        {
+            "Address": "gamefont",
+            "AssetPath": "Assets/Examples/AB/Fonts/gamefont.TTF",
+            "AssetGUID": "b09c0bdabae427f49bb6ca4e06ff7e53",
+            "AssetTags": [],
+            "BundleID": 0,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "LennoHeiNormal SDF",
+            "AssetPath": "Assets/Examples/AB/Fonts/LennoHeiNormal SDF.asset",
+            "AssetGUID": "c4a91dac221d5d64f853e5db3e1272ae",
+            "AssetTags": [],
+            "BundleID": 0,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "LennoHeiNormal",
+            "AssetPath": "Assets/Examples/AB/Fonts/LennoHeiNormal.ttf",
+            "AssetGUID": "c1a4ce26456099b4fbfe9e3ee00c73ed",
+            "AssetTags": [],
+            "BundleID": 0,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "LenonoHeimiddle",
+            "AssetPath": "Assets/Examples/AB/Fonts/LenonoHeimiddle.ttf",
+            "AssetGUID": "dde6fdf9b9367184690a2ba8f2e0abe0",
+            "AssetTags": [],
+            "BundleID": 0,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "simhei",
+            "AssetPath": "Assets/Examples/AB/Fonts/simhei.ttf",
+            "AssetGUID": "74ace01fdf4694847837a2826b8ed9f7",
+            "AssetTags": [],
+            "BundleID": 0,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "MainAOT.dll",
+            "AssetPath": "Assets/Examples/AB/HotDll/PC/MainAOT.dll.bytes",
+            "AssetGUID": "ed7e9763015611a4aa3e2096a5ba5a72",
+            "AssetTags": [],
+            "BundleID": 1,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "mscorlib.dll",
+            "AssetPath": "Assets/Examples/AB/HotDll/PC/mscorlib.dll.bytes",
+            "AssetGUID": "ca8c8d1d564f29c429eb3e0c53701f01",
+            "AssetTags": [],
+            "BundleID": 1,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Newtonsoft.Json.dll",
+            "AssetPath": "Assets/Examples/AB/HotDll/PC/Newtonsoft.Json.dll.bytes",
+            "AssetGUID": "795298bed68b34940a1c240ea52fc5d7",
+            "AssetTags": [],
+            "BundleID": 1,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "QFramework.dll",
+            "AssetPath": "Assets/Examples/AB/HotDll/PC/QFramework.dll.bytes",
+            "AssetGUID": "152f85f4433bef24e8335e7074d2dd2e",
+            "AssetTags": [],
+            "BundleID": 1,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "System.Core.dll",
+            "AssetPath": "Assets/Examples/AB/HotDll/PC/System.Core.dll.bytes",
+            "AssetGUID": "d009881bd08d70040acdf8d4d86fe285",
+            "AssetTags": [],
+            "BundleID": 1,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "System.dll",
+            "AssetPath": "Assets/Examples/AB/HotDll/PC/System.dll.bytes",
+            "AssetGUID": "b3cc0ea68933b044ea9bfb1ab52559f8",
+            "AssetTags": [],
+            "BundleID": 1,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "UnityEngine.CoreModule.dll",
+            "AssetPath": "Assets/Examples/AB/HotDll/PC/UnityEngine.CoreModule.dll.bytes",
+            "AssetGUID": "39f3e4bb1a3f130488cd66dd5eadf1df",
+            "AssetTags": [],
+            "BundleID": 1,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "YooAsset.dll",
+            "AssetPath": "Assets/Examples/AB/HotDll/PC/YooAsset.dll.bytes",
+            "AssetGUID": "4018a95e70c632c43bf02292406c158e",
+            "AssetTags": [],
+            "BundleID": 1,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Football",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Character/Football.prefab",
+            "AssetGUID": "f1734c01c806b6a43bcc242160df1dc0",
+            "AssetTags": [],
+            "BundleID": 2,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "goalkeeper ",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Character/goalkeeper .prefab",
+            "AssetGUID": "31a955cb47b764a48a0e699a341addf9",
+            "AssetTags": [],
+            "BundleID": 2,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Player",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Character/Player.prefab",
+            "AssetGUID": "e99620d6176ad4d8d955c9fea5b84170",
+            "AssetTags": [],
+            "BundleID": 2,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Effect_QiuWang",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Effect/Effect_QiuWang.prefab",
+            "AssetGUID": "11bccbe8b2d16ce46a4cf2495fda366e",
+            "AssetTags": [],
+            "BundleID": 3,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Ball_FeiHuoLiuXing",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Football/Ball_FeiHuoLiuXing.prefab",
+            "AssetGUID": "ebcbaabae353d0644ba2bc6527dbd22f",
+            "AssetTags": [],
+            "BundleID": 4,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Ball_HeiBai",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Football/Ball_HeiBai.prefab",
+            "AssetGUID": "86b739438fc51c84fa0ccb2c105dba4e",
+            "AssetTags": [],
+            "BundleID": 4,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Ball_PuTianTongQing",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Football/Ball_PuTianTongQing.prefab",
+            "AssetGUID": "b9e323197180360468e5d773d670df03",
+            "AssetTags": [],
+            "BundleID": 4,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Ball_SangBaRongYao",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Football/Ball_SangBaRongYao.prefab",
+            "AssetGUID": "ba184a3d19d22da4f847abc8bd327399",
+            "AssetTags": [],
+            "BundleID": 4,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Ball_TuanDuiZhiXing",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Football/Ball_TuanDuiZhiXing.prefab",
+            "AssetGUID": "c379a30604c99ac4ca635ba2f8bccd17",
+            "AssetTags": [],
+            "BundleID": 4,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "RandomMode_Test",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Item_RandomModel/RandomMode_Test.prefab",
+            "AssetGUID": "4f9a6fff8f6209f43812d5888bf67dfe",
+            "AssetTags": [],
+            "BundleID": 5,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "RandomMode_Test1",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Item_RandomModel/RandomMode_Test1.prefab",
+            "AssetGUID": "8e4907394c84b624ba79bd8776a18800",
+            "AssetTags": [],
+            "BundleID": 5,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "RandomMode_Test2",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Item_RandomModel/RandomMode_Test2.prefab",
+            "AssetGUID": "cb675fbb07a944a419bbaab4c89ae07f",
+            "AssetTags": [],
+            "BundleID": 5,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_Ai",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_Ai.prefab",
+            "AssetGUID": "1fa3895937fb66b428f227c820dc8d7e",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_Ai_Yellow",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_Ai_Yellow.prefab",
+            "AssetGUID": "175a9680ab3c9bb40aa2c242336dd29f",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_Big",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_Big.prefab",
+            "AssetGUID": "be2d550e3a36d804a87c2565a61171d1",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_Car01",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_Car01.prefab",
+            "AssetGUID": "a45f15836bd01a84ab2d5c1ecc377dd0",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_Car02",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_Car02.prefab",
+            "AssetGUID": "69eeb1075f9e9e842b516270bcc7eb94",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_Car03",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_Car03.prefab",
+            "AssetGUID": "59fa4473e98272c4388c43552f659d59",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_DingZi",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_DingZi.prefab",
+            "AssetGUID": "f100d57e04ffa7749bb82cefa08aa99b",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_Gao",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_Gao.prefab",
+            "AssetGUID": "ce8dc24e989822d40a36bb55341720d6",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_Gao_Yellow",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_Gao_Yellow.prefab",
+            "AssetGUID": "07f37d4165c9d0a4593f41dd879616d9",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_JiZhuangXiang",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_JiZhuangXiang.prefab",
+            "AssetGUID": "4604bd998fea43147b344591cd958203",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_JiZhuangXiangFloor",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_JiZhuangXiangFloor.prefab",
+            "AssetGUID": "ea7e4e3e5f5e32a468606e15e8604bcf",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_JiZhuangXiangFloor01",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_JiZhuangXiangFloor01.prefab",
+            "AssetGUID": "79338fe5fa37423498ee5ec830369fdb",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_JiZhuangXiangFloorBlue",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_JiZhuangXiangFloorBlue.prefab",
+            "AssetGUID": "457ea359d801d1d4d8236efd962f6d8b",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_JiZhuangXiangFloorBrown",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_JiZhuangXiangFloorBrown.prefab",
+            "AssetGUID": "58f5e55d369a2654bb7ae30e70c344fe",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_JiZhuangXiangFloorOrange",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_JiZhuangXiangFloorOrange.prefab",
+            "AssetGUID": "c83daee600c37684c934ed6016e76c99",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_RandomModel",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_RandomModel.prefab",
+            "AssetGUID": "3feee9f543f7d9b498c32d07b29e6eee",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_RandomModelLateralRun",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_RandomModelLateralRun.prefab",
+            "AssetGUID": "ae5d2b5061db5e44d9fe29450fb466f1",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_RandomModelLateralRun01",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_RandomModelLateralRun01.prefab",
+            "AssetGUID": "5a74caa4f903b6d4c9cd435d5f5e2def",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_RandomModelRun",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_RandomModelRun.prefab",
+            "AssetGUID": "98d743bb49e316b4c95ddaeec52ccf4b",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_RandomModelRunBack",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_RandomModelRunBack.prefab",
+            "AssetGUID": "c78cc2fad275d0640a2919279e34742d",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_ShuiNiGuan",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_ShuiNiGuan.prefab",
+            "AssetGUID": "1712c6ef9859a2d408d04a40c93d24bf",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_Zhong",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_Zhong.prefab",
+            "AssetGUID": "a234f76bf3b28184384901fc57cb518e",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Block_Zhong_Yellow",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Block_Zhong_Yellow.prefab",
+            "AssetGUID": "61fc610796569bf4fb7688fee18da904",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Coin",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Coin.prefab",
+            "AssetGUID": "a7e3a74fd7b8c964d87a583077ced8dd",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Item_AddTime1",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Item_AddTime1.prefab",
+            "AssetGUID": "130ab493c02a05c408f45239aacb50e1",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Item_AddTime2",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Item_AddTime2.prefab",
+            "AssetGUID": "d331a655b3792124ea2bdce3452dc4a2",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "RandomModelAtlas_AddTime2",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Item_AddTime2/RandomModelAtlas_AddTime2.prefab",
+            "AssetGUID": "23159286785ef824089e125975210031",
+            "AssetTags": [],
+            "BundleID": 7,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Item_Magnet",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Item_Magnet.prefab",
+            "AssetGUID": "731236d460eb94244a6676f010b623df",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Item_Multiply",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Item_Multiply.prefab",
+            "AssetGUID": "39897fcf34cf97140908094cd646619f",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Item_ShootGoal",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Item_ShootGoal.prefab",
+            "AssetGUID": "bfac909c922fb7b4eba5097ba4919272",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Item_Sprite",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/Item_Sprite.prefab",
+            "AssetGUID": "1e002b192e56e184a8ebee727d0fd0c5",
+            "AssetTags": [],
+            "BundleID": 6,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "PGItem_Down",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/PGItem/PGItem_Down.prefab",
+            "AssetGUID": "539a04b7ecde5e347b4667433a95ceca",
+            "AssetTags": [],
+            "BundleID": 8,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "PGItem_Left",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/PGItem/PGItem_Left.prefab",
+            "AssetGUID": "0a76f1e506eaec8468c92a76325cf059",
+            "AssetTags": [],
+            "BundleID": 8,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "PGItem_Right",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/PGItem/PGItem_Right.prefab",
+            "AssetGUID": "0861ec9a4d9de5949ba7626ae987b25e",
+            "AssetTags": [],
+            "BundleID": 8,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "PGItem_Run",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/PGItem/PGItem_Run.prefab",
+            "AssetGUID": "039b180a2ac648d42a7df238275b7889",
+            "AssetTags": [],
+            "BundleID": 8,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "PGItem_Shoot",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/PGItem/PGItem_Shoot.prefab",
+            "AssetGUID": "34bc7bc7b955c67428d41e3179234039",
+            "AssetTags": [],
+            "BundleID": 8,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "PGItem_Up",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/PGItem/PGItem_Up.prefab",
+            "AssetGUID": "d3a24eb5ca8303147b395f899f220a1a",
+            "AssetTags": [],
+            "BundleID": 8,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "RandomModelAtlas",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Items/RandomModelAtlas/RandomModelAtlas.prefab",
+            "AssetGUID": "3f433f2395ed60a48a3cdd18bd43fd3d",
+            "AssetTags": [],
+            "BundleID": 9,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Scene_Building_B_L3_01",
+            "AssetPath": "Assets/Examples/AB/Prefabs/NewBuilding/Scene_Building_B_L3_01.prefab",
+            "AssetGUID": "56d1a82ce2249534689a5bd5bfaf6c52",
+            "AssetTags": [],
+            "BundleID": 10,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Scene_Building_B_L3_02",
+            "AssetPath": "Assets/Examples/AB/Prefabs/NewBuilding/Scene_Building_B_L3_02.prefab",
+            "AssetGUID": "9c478cbe26fc24b4498d165ede2221c5",
+            "AssetTags": [],
+            "BundleID": 10,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Scene_Building_B_R3_01",
+            "AssetPath": "Assets/Examples/AB/Prefabs/NewBuilding/Scene_Building_B_R3_01.prefab",
+            "AssetGUID": "6ca0f07af39d4b44eaa3e88d1ed3ae40",
+            "AssetTags": [],
+            "BundleID": 10,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Scene_Building_B_R3_02",
+            "AssetPath": "Assets/Examples/AB/Prefabs/NewBuilding/Scene_Building_B_R3_02.prefab",
+            "AssetGUID": "b6813085baf32df4b8f289d1637c1d2f",
+            "AssetTags": [],
+            "BundleID": 10,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Scene_Building_Y_L2_01",
+            "AssetPath": "Assets/Examples/AB/Prefabs/NewBuilding/Scene_Building_Y_L2_01.prefab",
+            "AssetGUID": "55c6f256eff9bdf458447f8158c4ce77",
+            "AssetTags": [],
+            "BundleID": 10,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Scene_Building_Y_L2_02",
+            "AssetPath": "Assets/Examples/AB/Prefabs/NewBuilding/Scene_Building_Y_L2_02.prefab",
+            "AssetGUID": "2d07b52ad57789c40a8436d1ba95450e",
+            "AssetTags": [],
+            "BundleID": 10,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Scene_Building_Y_R2_01",
+            "AssetPath": "Assets/Examples/AB/Prefabs/NewBuilding/Scene_Building_Y_R2_01.prefab",
+            "AssetGUID": "dba27bf0ce2f4164ba2eb6c3e02ac9ff",
+            "AssetTags": [],
+            "BundleID": 10,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Scene_Building_Y_R2_02",
+            "AssetPath": "Assets/Examples/AB/Prefabs/NewBuilding/Scene_Building_Y_R2_02.prefab",
+            "AssetGUID": "c61fb02317321ce4abfd45fd268f39d6",
+            "AssetTags": [],
+            "BundleID": 10,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Pattern_1",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Patterns/Pattern_1.prefab",
+            "AssetGUID": "d3cb7537d90215c4a823baa0e92d9757",
+            "AssetTags": [],
+            "BundleID": 11,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Pattern_2",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Patterns/Pattern_2.prefab",
+            "AssetGUID": "6da5849d8884d9d4abde7d979c733df2",
+            "AssetTags": [],
+            "BundleID": 11,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Pattern_3",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Patterns/Pattern_3.prefab",
+            "AssetGUID": "7c1bba81d9853ef479cbdf05e9873606",
+            "AssetTags": [],
+            "BundleID": 11,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Pattern_4",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Patterns/Pattern_4.prefab",
+            "AssetGUID": "a15135f7bc6bf7f47a070843709fae6b",
+            "AssetTags": [],
+            "BundleID": 11,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Floor",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Road/Floor.prefab",
+            "AssetGUID": "7e4439724c73e6847ab2176eef98ec1f",
+            "AssetTags": [],
+            "BundleID": 12,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Scene_Road",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Road/Scene_Road.prefab",
+            "AssetGUID": "58df9ca2db520c44999d98f9e4a35543",
+            "AssetTags": [],
+            "BundleID": 12,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "SideWalk",
+            "AssetPath": "Assets/Examples/AB/Prefabs/Road/SideWalk.prefab",
+            "AssetGUID": "e6744212f37620b4b896961837db810b",
+            "AssetTags": [],
+            "BundleID": 12,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "FX_ShootTime",
+            "AssetPath": "Assets/Examples/AB/Prefabs/ShootGoal/FX_ShootTime.prefab",
+            "AssetGUID": "763fd4c7aeb31104199e1b794ea471e2",
+            "AssetTags": [],
+            "BundleID": 13,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "SpawnObj",
+            "AssetPath": "Assets/Examples/AB/Prefabs/SpawnObj/SpawnObj.prefab",
+            "AssetGUID": "db90f53cce092e74db0c391f47928011",
+            "AssetTags": [],
+            "BundleID": 14,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_bobi_AGenTing",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_bobi_AGenTing.prefab",
+            "AssetGUID": "b228cf410095b44799992671cc6e24f2",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_bobi_BaXi",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_bobi_BaXi.prefab",
+            "AssetGUID": "7bb1a858ff45440a3a1fa7831f985e5d",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_bobi_DeGuo",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_bobi_DeGuo.prefab",
+            "AssetGUID": "ee1b27a790c6e47d7aa9fec44f37a36d",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_bobi_FaGuo",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_bobi_FaGuo.prefab",
+            "AssetGUID": "1557485e59c4f42f6949a387a0aed24b",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_bobi_HeLan",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_bobi_HeLan.prefab",
+            "AssetGUID": "ff40404c0819144e0a235b064bf19043",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_bobi_PuTaoYa",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_bobi_PuTaoYa.prefab",
+            "AssetGUID": "f115a824f6e894fba8ae5b8d49903982",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_bobi_XiBanYa",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_bobi_XiBanYa.prefab",
+            "AssetGUID": "d3485d6d1be4b46629f5bf5c13789c74",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_bobi_YiDaLi",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_bobi_YiDaLi.prefab",
+            "AssetGUID": "eb8fc67dd3e1f4b4c94adb2393c27c26",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_bobi_YingGeLan",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_bobi_YingGeLan.prefab",
+            "AssetGUID": "bb3fbd279b0c242ebabd62f489dd6dd6",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_momo_AGenTing",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_momo_AGenTing.prefab",
+            "AssetGUID": "a58be754f944940a6bafecfdbdd043f2",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_momo_BaXi",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_momo_BaXi.prefab",
+            "AssetGUID": "95b9ddf3c31af4c748478955c47db387",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_momo_DeGuo",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_momo_DeGuo.prefab",
+            "AssetGUID": "40f0b4d1c92ea4480bfa9f9753122d94",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_momo_FaGuo",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_momo_FaGuo.prefab",
+            "AssetGUID": "4ee17faa612684fde8c467edbd096c0f",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_momo_HeLan",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_momo_HeLan.prefab",
+            "AssetGUID": "9c69c236762b14ce0a31995878d56638",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_momo_PuTaoYa",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_momo_PuTaoYa.prefab",
+            "AssetGUID": "d2ebf62570e564a379e8eb1876e1eee3",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_momo_XiBanYa",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_momo_XiBanYa.prefab",
+            "AssetGUID": "e78cd02d18961467c992e11f849de36f",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_momo_YiDaLi",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_momo_YiDaLi.prefab",
+            "AssetGUID": "c7f73e7cd93e6448680b234673339e5b",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_momo_YingGeLan",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_momo_YingGeLan.prefab",
+            "AssetGUID": "f65b847d90fc04754933b54036c3d60c",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_SaLi_AGenTing",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_SaLi_AGenTing.prefab",
+            "AssetGUID": "3d905c753428f44e487db65067229f7c",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_SaLi_BaXi",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_SaLi_BaXi.prefab",
+            "AssetGUID": "e886b2a70d6314f409d0ea1fa4b95fad",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_SaLi_DeGuo",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_SaLi_DeGuo.prefab",
+            "AssetGUID": "7e93f2a1e5b204c26af9275bf23bfe38",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_SaLi_FaGuo",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_SaLi_FaGuo.prefab",
+            "AssetGUID": "6888bf05953a84e19a24779f60018c2d",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_SaLi_HeLan",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_SaLi_HeLan.prefab",
+            "AssetGUID": "aff4effc47e4d4145805743014c6204d",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_SaLi_PuTaoYa",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_SaLi_PuTaoYa.prefab",
+            "AssetGUID": "f3dd273ad76614f89b66a9d3551dcc8f",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_SaLi_XiBanYa",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_SaLi_XiBanYa.prefab",
+            "AssetGUID": "0048acf14ac2a4767a1164297e1da924",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_SaLi_YiDaLi",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_SaLi_YiDaLi.prefab",
+            "AssetGUID": "98ad636118d9247f3b9b7ef8449ff14c",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_SaLi_YingGeLan",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_SaLi_YingGeLan.prefab",
+            "AssetGUID": "713e9496232cf4db19c4365de41ed539",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_Sugar_AGenTing",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_Sugar_AGenTing.prefab",
+            "AssetGUID": "8b8e3f4de323745188b5f60786951b7c",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_Sugar_BaXi",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_Sugar_BaXi.prefab",
+            "AssetGUID": "125efe61a4efe45ae87a4305faa8e247",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_Sugar_DeGuo",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_Sugar_DeGuo.prefab",
+            "AssetGUID": "e837975e61a474a97aaabe8959aed299",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_Sugar_FaGuo",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_Sugar_FaGuo.prefab",
+            "AssetGUID": "e61761d65c119409c959622d412cccdb",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_Sugar_HeLan",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_Sugar_HeLan.prefab",
+            "AssetGUID": "517c5e16b26e341ceaf42d7910772af2",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_Sugar_PuTaoYa",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_Sugar_PuTaoYa.prefab",
+            "AssetGUID": "2e3b66aa542ad479986f801ecebe7f5a",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_Sugar_XiBanYa",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_Sugar_XiBanYa.prefab",
+            "AssetGUID": "b7960205607cc489ebd30b1c128a6e67",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_Sugar_YiDaLi",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_Sugar_YiDaLi.prefab",
+            "AssetGUID": "b762ae77e11824bd5b1f20b846d79d47",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Jersey_Sugar_YingGeLan",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Jersey_Sugar_YingGeLan.prefab",
+            "AssetGUID": "14d6a737f1b634554a69c186ee1923d3",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Play_bobi",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Play_bobi.prefab",
+            "AssetGUID": "98a52c480da744f86bc52e83d7f4fc35",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Play_momo",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Play_momo.prefab",
+            "AssetGUID": "a14f22002fbe6406fb4232b8b39fcb08",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Play_SaLi",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Play_SaLi.prefab",
+            "AssetGUID": "90c007827037245f8b9243d3d32a48fb",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "Play_Sugar",
+            "AssetPath": "Assets/Examples/AB/Prefabs/TuZi/Play_Sugar.prefab",
+            "AssetGUID": "8f8e716e1426f4094b0afd4dc7c50f65",
+            "AssetTags": [],
+            "BundleID": 15,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "BattleCanvas",
+            "AssetPath": "Assets/Examples/AB/PrefabsUI/BattleCanvas.prefab",
+            "AssetGUID": "2fba18fad35331846a7226ad67869e43",
+            "AssetTags": [],
+            "BundleID": 16,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "CoinPrefab",
+            "AssetPath": "Assets/Examples/AB/PrefabsUI/CoinPrefab.prefab",
+            "AssetGUID": "f9d1e13754829d04888a6472bbf49296",
+            "AssetTags": [],
+            "BundleID": 16,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "BattleCanvas1",
+            "AssetPath": "Assets/Examples/AB/PrefabsUI/history/BattleCanvas1.prefab",
+            "AssetGUID": "b38f4ce52fcde9e4baaab0a149792754",
+            "AssetTags": [],
+            "BundleID": 17,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "MainUICanvas",
+            "AssetPath": "Assets/Examples/AB/PrefabsUI/MainUICanvas.prefab",
+            "AssetGUID": "7c0f752a49e4d6f41aa39700d5c4d968",
+            "AssetTags": [],
+            "BundleID": 16,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "PandaPlayer",
+            "AssetPath": "Assets/Examples/AB/PrefabsUI/PandaPlayer.prefab",
+            "AssetGUID": "e43ddc8d65e1f7648a2ae089bf5eee6b",
+            "AssetTags": [],
+            "BundleID": 16,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "GameScene",
+            "AssetPath": "Assets/Examples/AB/Scenes/GameScene.unity",
+            "AssetGUID": "662dfb58bcee5bc47a496352d9e895b5",
+            "AssetTags": [],
+            "BundleID": 18,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "MainScene",
+            "AssetPath": "Assets/Examples/AB/Scenes/MainScene.unity",
+            "AssetGUID": "86022516e2211104894615b5f589e48a",
+            "AssetTags": [],
+            "BundleID": 18,
+            "DependBundleIDs": []
+        }
+    ],
+    "BundleList": [
+        {
+            "BundleName": "assets_examples_ab_fonts.bundle",
+            "UnityCRC": 0,
+            "FileHash": "a3e34dff8e290062af599bf320e71f1b",
+            "FileCRC": 0,
+            "FileSize": 25491490,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_hotdll_pc.bundle",
+            "UnityCRC": 0,
+            "FileHash": "780ff9648c954afdfd3d10c37aafa3ed",
+            "FileCRC": 0,
+            "FileSize": 4752384,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_character.bundle",
+            "UnityCRC": 0,
+            "FileHash": "d2318cf6ed77a8ec4484692e13732eff",
+            "FileCRC": 0,
+            "FileSize": 73045,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_effect.bundle",
+            "UnityCRC": 0,
+            "FileHash": "61e70d84323a1e1403e4bc3b5d09eee7",
+            "FileCRC": 0,
+            "FileSize": 3564,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_football.bundle",
+            "UnityCRC": 0,
+            "FileHash": "104de9b01545a9ce80329755c480c5ba",
+            "FileCRC": 0,
+            "FileSize": 11483,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_item_randommodel.bundle",
+            "UnityCRC": 0,
+            "FileHash": "88845eec0452fc250194b47c6229c6e0",
+            "FileCRC": 0,
+            "FileSize": 97046,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_items.bundle",
+            "UnityCRC": 0,
+            "FileHash": "b5425d7ebc36c48b6b6a65e3841db8af",
+            "FileCRC": 0,
+            "FileSize": 816182,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_items_item_addtime2.bundle",
+            "UnityCRC": 0,
+            "FileHash": "bb98f729036ffea22773f469b7346c37",
+            "FileCRC": 0,
+            "FileSize": 1492,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_items_pgitem.bundle",
+            "UnityCRC": 0,
+            "FileHash": "e9723c41aa574f6912856d1a45220583",
+            "FileCRC": 0,
+            "FileSize": 20376,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_items_randommodelatlas.bundle",
+            "UnityCRC": 0,
+            "FileHash": "e62c89eec4d42d0fb6a632d0983cac07",
+            "FileCRC": 0,
+            "FileSize": 1647,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_newbuilding.bundle",
+            "UnityCRC": 0,
+            "FileHash": "65b8cb2002a78a7efb24af2ca88b5e12",
+            "FileCRC": 0,
+            "FileSize": 28534,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_patterns.bundle",
+            "UnityCRC": 0,
+            "FileHash": "494df33e281be42f24f2ad4e0c6d3c06",
+            "FileCRC": 0,
+            "FileSize": 6186737,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_road.bundle",
+            "UnityCRC": 0,
+            "FileHash": "d076c9870fce45eb1e0d848eeae36626",
+            "FileCRC": 0,
+            "FileSize": 42416,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_shootgoal.bundle",
+            "UnityCRC": 0,
+            "FileHash": "c19792be838cd44e691474c1e4b8fc16",
+            "FileCRC": 0,
+            "FileSize": 6404,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_spawnobj.bundle",
+            "UnityCRC": 0,
+            "FileHash": "51c5850834d4f58a9331d469eaf02f6d",
+            "FileCRC": 0,
+            "FileSize": 3236,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabs_tuzi.bundle",
+            "UnityCRC": 0,
+            "FileHash": "ff871cde2a235fde24e0cdab1f20a3db",
+            "FileCRC": 0,
+            "FileSize": 1342324,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabsui.bundle",
+            "UnityCRC": 0,
+            "FileHash": "0524c57ef317f1c6cb9932c01697dc08",
+            "FileCRC": 0,
+            "FileSize": 144976,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_prefabsui_history.bundle",
+            "UnityCRC": 0,
+            "FileHash": "277a20c91a58020daba8f81d84f455ba",
+            "FileCRC": 0,
+            "FileSize": 616102,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        },
+        {
+            "BundleName": "assets_examples_ab_scenes.bundle",
+            "UnityCRC": 0,
+            "FileHash": "6aa23c4a520b98b1bc28578113f8951e",
+            "FileCRC": 0,
+            "FileSize": 5547071,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundleIDs": []
+        }
+    ]
+}

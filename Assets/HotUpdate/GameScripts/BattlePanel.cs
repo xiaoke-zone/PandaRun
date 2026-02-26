@@ -26,65 +26,113 @@ public class BattlePanel : UIBase
         UpdateUI();
     }
 
+    //public override void OnOpen(object data = null)
+    //{
+    //    base.OnOpen(data);
+    //    // 重置数据
+    //    mRemainingTime = 60f;
+    //    mCurrentGold = 0; 
+    //    mIsGameOver = false;
+
+    //    // 重置 Model 里的初始距离
+    //    var model = this.GetModel<IPandaRunModel>();
+    //    model.CurDistance.Value = 0;
+
+    //    // 监听距离变化，自动更新 UI
+    //    model.CurDistance.Register(dist =>
+    //    {
+    //        if (mDistanceText) mDistanceText.text = $"Dist: {dist:F1}m";
+    //    }).UnRegisterWhenGameObjectDestroyed(gameObject);
+
+
+    //    // 1. 监听金币增加事件
+    //    this.RegisterEvent<GoldPickedEvent>(e =>
+    //    {
+    //        mCurrentGold += e.Amount;
+    //        if (mGoldText != null) mGoldText.text = $"Gold: {mCurrentGold}";
+
+    //        //Debug.Log($"面板收到金币更新: {mCurrentGold}");
+    //    }).UnRegisterWhenGameObjectDestroyed(gameObject);
+
+    //    // 2. 监听撞击事件
+    //    this.RegisterEvent<ObstacleHitEvent>(e =>
+    //    {
+    //        Debug.Log("面板收到撞击消息，准备结算...");
+
+    //        // 延迟一点点或者直接打开结算面板
+    //        SimpleUIManager.Instance.OpenPanel("GameResultPanel", mCurrentGold);
+
+    //        // 顺便把自己藏起来
+    //        SimpleUIManager.Instance.HidePanel("BattlePanel");
+    //    }).UnRegisterWhenGameObjectDestroyed(gameObject);
+
+
+    //    Debug.Log(">>> 跑酷开始！ <<<");
+    //}
+
     public override void OnOpen(object data = null)
     {
         base.OnOpen(data);
-        // 重置数据
-        mRemainingTime = 60f;
-        mCurrentGold = 0; 
-        mIsGameOver = false;
-
-        // 重置 Model 里的初始距离
         var model = this.GetModel<IPandaRunModel>();
-        model.CurDistance.Value = 0;
 
-        // 监听距离变化，自动更新 UI
-        model.CurDistance.Register(dist =>
-        {
-            if (mDistanceText) mDistanceText.text = $"Dist: {dist:F1}m";
+        // 监听时间
+        model.RemainingTime.RegisterWithInitValue(t => {
+            mTimeText.text = $"Time: {Mathf.CeilToInt(t)}s";
+            if (t <= 0) this.SendCommand<GameOverCommand>(); // 时间到发指令
+        }).UnRegisterWhenGameObjectDestroyed(gameObject);
+
+        // 监听金币 (Panda 吃金币时直接改 Model 即可)
+        model.CurGold.RegisterWithInitValue(g => {
+            mGoldText.text = $"Gold: {g}";
+        }).UnRegisterWhenGameObjectDestroyed(gameObject);
+
+        // 监听距离
+        model.CurDistance.RegisterWithInitValue(d => {
+            mDistanceText.text = $"Dist: {d:F1}m";
+        }).UnRegisterWhenGameObjectDestroyed(gameObject);
+
+        // 监听撞击
+        this.RegisterEvent<ObstacleHitEvent>(e => {
+            this.SendCommand<GameOverCommand>();
         }).UnRegisterWhenGameObjectDestroyed(gameObject);
 
 
-        // 1. 监听金币增加事件
-        this.RegisterEvent<GoldPickedEvent>(e =>
-        {
-            mCurrentGold += e.Amount;
-            if (mGoldText != null) mGoldText.text = $"Gold: {mCurrentGold}";
-
-            //Debug.Log($"面板收到金币更新: {mCurrentGold}");
-        }).UnRegisterWhenGameObjectDestroyed(gameObject);
-
-        // 2. 监听撞击事件
-        this.RegisterEvent<ObstacleHitEvent>(e =>
-        {
-            Debug.Log("面板收到撞击消息，准备结算...");
-
-            // 延迟一点点或者直接打开结算面板
-            SimpleUIManager.Instance.OpenPanel("GameResultPanel", mCurrentGold);
-
-            // 顺便把自己藏起来
-            SimpleUIManager.Instance.HidePanel("BattlePanel");
-        }).UnRegisterWhenGameObjectDestroyed(gameObject);
-
-
-        Debug.Log(">>> 跑酷开始！ <<<");
+        // 一切就绪后，发送开始指令
+        this.SendCommand<StartGameCommand>();
     }
 
     private void Update()
     {
         if (mIsGameOver) return;
          
-        // 这里不再手动算 mDistance += Time.deltaTime * 10f;
-        // 只需要处理倒计时逻辑
-        if (mRemainingTime > 0)
+        //// 这里不再手动算 mDistance += Time.deltaTime * 10f;
+        //// 只需要处理倒计时逻辑
+        //if (mRemainingTime > 0)
+        //{
+        //    mRemainingTime -= Time.deltaTime;
+        //    if (mTimeText) mTimeText.text = $"Time: {Mathf.CeilToInt(mRemainingTime)}s";
+        //}
+        //else
+        //{
+        //    mRemainingTime = 0;
+        //    OnTimeUp();
+        //}
+
+
+        var model = this.GetModel<IPandaRunModel>();
+
+        // 只有在游戏中，且时间大于 0 时，扣除时间
+        if (model.State.Value == GameState.Playing)
         {
-            mRemainingTime -= Time.deltaTime;
-            if (mTimeText) mTimeText.text = $"Time: {Mathf.CeilToInt(mRemainingTime)}s";
-        }
-        else
-        {
-            mRemainingTime = 0;
-            OnTimeUp();
+            if (model.RemainingTime.Value > 0)
+            {
+                model.RemainingTime.Value -= Time.deltaTime;
+            }
+            else
+            {
+                // 时间到了，直接发结束指令
+                this.SendCommand<GameOverCommand>();
+            }
         }
 
     }

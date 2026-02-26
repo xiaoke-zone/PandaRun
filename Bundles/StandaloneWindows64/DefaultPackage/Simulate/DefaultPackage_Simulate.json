@@ -10,7 +10,7 @@
     "BuildPipeline": "EditorSimulateBuildPipeline",
     "PackageName": "DefaultPackage",
     "PackageVersion": "Simulate",
-    "PackageNote": "2026/2/11 14:36:22",
+    "PackageNote": "2026/2/26 15:39:24",
     "AssetList": [
         {
             "Address": "gamefont",
@@ -50,6 +50,14 @@
             "AssetGUID": "74ace01fdf4694847837a2826b8ed9f7",
             "AssetTags": [],
             "BundleID": 0,
+            "DependBundleIDs": []
+        },
+        {
+            "Address": "HotUpdate.dll",
+            "AssetPath": "Assets/Examples/AB/HotDll/PC/HotUpdate.dll.bytes",
+            "AssetGUID": "ec92c587f644fba408eb27e7eca7078e",
+            "AssetTags": [],
+            "BundleID": 1,
             "DependBundleIDs": []
         },
         {
@@ -1035,7 +1043,7 @@
             "UnityCRC": 0,
             "FileHash": "a3e34dff8e290062af599bf320e71f1b",
             "FileCRC": 0,
-            "FileSize": 25491490,
+            "FileSize": 25497660,
             "Encrypted": false,
             "Tags": [],
             "DependBundleIDs": []
@@ -1045,7 +1053,7 @@
             "UnityCRC": 0,
             "FileHash": "780ff9648c954afdfd3d10c37aafa3ed",
             "FileCRC": 0,
-            "FileSize": 4752384,
+            "FileSize": 4781568,
             "Encrypted": false,
             "Tags": [],
             "DependBundleIDs": []

@@ -1,19 +1,20 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 using QFramework;
+using TMPro;
 
 // 继承你的 UIBase 以接入 SimpleUIManager 
 public class GameResultPanel : UIBase
 {
     // --- UI 组件 ---
-    private Text mCurrentGoldText; // 本局获得
-    private Text mTotalGoldText;   // 账户总计 
+    private TMP_Text mCurrentGoldText; // 本局获得
+    private TMP_Text mTotalGoldText;   // 账户总计 
     private Button mBtnHome;       // 返回主页
 
     public override void BindComponents()
     {
-        mCurrentGoldText = transform.Find("CurrentGoldText")?.GetComponent<Text>();
-        mTotalGoldText = transform.Find("TotalGoldText")?.GetComponent<Text>(); 
+        mCurrentGoldText = transform.Find("CurrentGoldText")?.GetComponent<TMP_Text>();
+        mTotalGoldText = transform.Find("TotalGoldText")?.GetComponent<TMP_Text>(); 
         mBtnHome = transform.Find("BtnHome")?.GetComponent<Button>();
 
         // 绑定返回主页逻辑
@@ -62,7 +63,7 @@ public class GameResultPanel : UIBase
 
         // 3. UI 表现
         if (mCurrentGoldText != null)
-            mCurrentGoldText.text = $"+ {goldCollectedThisRound}";
+            mCurrentGoldText.text = $"本局游戏获得金币: {goldCollectedThisRound}";
 
         if (mTotalGoldText != null)
             mTotalGoldText.text = $"Total: {model.TotalGold.Value}";

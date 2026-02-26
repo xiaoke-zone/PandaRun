@@ -28,3 +28,12 @@ public class GoldPickedEvent
 
 // 碰到障碍物事件
 public class ObstacleHitEvent { }
+
+
+/// <summary>
+/// 游戏结束事件
+/// </summary>
+public class GameOverEvent
+{
+    // 如果需要传递额外信息可以在这里加，比如结束原因
+}

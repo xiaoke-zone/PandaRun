@@ -24,6 +24,9 @@ public class PandaController : MonoBehaviour, IController, ICanSendEvent
 
     void Update()
     {
+        // 只有在游戏中才允许移动和处理输入
+        if (this.GetModel<IPandaRunModel>().State.Value != GameState.Playing) return;
+
         HandleInput();
         MovePanda();
     }
@@ -106,7 +109,11 @@ public class PandaController : MonoBehaviour, IController, ICanSendEvent
         if (other.CompareTag("Coin"))
         {
             // 1. 逻辑：发送金币增加事件
-            this.SendEvent(new GoldPickedEvent { Amount = 1 });
+            //this.SendEvent(new GoldPickedEvent { Amount = 1 });
+
+            // 直接修改 Model，UI 会自动因为 Register 而刷新
+            this.GetModel<IPandaRunModel>().CurGold.Value += 1;
+             
 
             // 2. 表现：播放音效（可选）
             // AudioKit.PlaySound("CoinSfx");
